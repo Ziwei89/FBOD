@@ -12,7 +12,7 @@ Aiming at the specific characteristics of flying bird  objects in surveillance v
 **<font color=red>Note: </font>The dataset used in this article (surveillance video flying bird object dataset), part of which cannot be made public. We have collected the publicly available dataset FBD-SV-2024, which is available! Please visit https://github.com/Ziwei89/FBD-SV-2024_github for  the dataset download link and related processing scripts.**
 
 This project is the article implementation code. The model input of this project is n consecutive frames of images (take 5 consecutive frames as an example), and the bounding box information of the flying bird object in the middle frame is predicted (if n=1, the bounding box information of the flying bird object in the current frame is predicted.    
-<font color=red>Note: </font>A small amount of code was sourced from other projects or the Internet. Please contact sun_zi_wei@my.swjtu.edu.cn for special instructions or rights requirements. This project can be used for study and research, not for commercial activities.  
+<font color=red>Note: </font>A small amount of code was sourced from other projects or the Internet. Please contact sun_zi_wei@163.com for special instructions or rights requirements. This project can be used for study and research, not for commercial activities.  
 
 <font color=red>Please refer to the paper if the project is useful for your work: </font>
 ```
